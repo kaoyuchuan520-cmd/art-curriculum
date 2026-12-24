@@ -122,42 +122,51 @@
 
   <!-- NAVBAR -->
   <header class="fixed top-0 left-0 right-0 z-40 glass-nav transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
         
         <!-- Logo -->
-        <a href="#" class="flex items-center space-x-3 group">
-          <div class="ink-stamp w-11 h-11 text-lg group-hover:scale-105 transition-transform duration-300">
+        <a href="#" class="flex items-center space-x-3 group shrink-0">
+          <div class="ink-stamp w-11 h-11 text-lg group-hover:scale-105 transition-transform duration-300 shrink-0">
             白川
           </div>
           <div>
-            <div class="font-serif-title font-bold text-xl sm:text-2xl text-ink tracking-tight flex items-center gap-2">
+            <div class="font-serif-title font-bold text-xl sm:text-2xl text-ink tracking-tight flex items-center gap-2 whitespace-nowrap">
               藝融白川 <span class="text-xs font-normal px-2 py-0.5 rounded bg-sand text-crimson border border-crimson/20">美學地圖</span>
             </div>
-            <div class="text-xs text-gray-500 font-sans tracking-wide">嘉義市西區大同國民小學 ‧ 高玉娟老師課程設計</div>
+            <div class="text-xs text-gray-500 font-sans tracking-wide whitespace-nowrap">嘉義市西區大同國民小學 ‧ 高玉娟老師課程設計</div>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
-        <nav class="hidden lg:flex items-center space-x-3 xl:space-x-4 font-serif-title font-medium text-xs sm:text-sm text-gray-700">
-          <a href="#roadmap" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson">6道地圖</a>
-          <a href="#orientations" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson">3取向</a>
-          <a href="#courses" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson">年級單元</a>
-          <a href="#chen-quiz" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson font-bold text-amber-800">🎨 陳澄波</a>
-          <a href="#lin-quiz" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson font-bold text-emerald-800">🌾 林玉山</a>
-          <a href="ishikawa-quiz.html" class="hover:text-indigo-800 transition-colors py-1.5 px-2.5 rounded-lg bg-indigo-50 text-indigo-900 border border-indigo-200 font-bold hover:bg-indigo-100 whitespace-nowrap">🏛️ 石川欽一郎</a>
-          <a href="#assessment" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson">評量特色</a>
-          <a href="#quiz-section" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson font-bold text-crimson">🎯 實務自評</a>
-          <a href="#posters" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson">海報特展</a>
+        <nav class="hidden xl:flex items-center space-x-2.5 2xl:space-x-4 font-serif-title font-medium text-xs 2xl:text-sm text-gray-700">
+          <a href="#roadmap" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson whitespace-nowrap">6道地圖</a>
+          <a href="#orientations" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson whitespace-nowrap">3取向</a>
+          <a href="#courses" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson whitespace-nowrap">年級單元</a>
+          <a href="#chen-quiz" data-quiz-trigger="chen" title="陳澄波測驗（點擊前往）" class="inline-flex items-center gap-1 hover:text-crimson transition-colors py-1.5 px-2 rounded-lg bg-amber-50/70 hover:bg-amber-100/80 border border-amber-200/80 font-bold text-amber-800 whitespace-nowrap">
+            <span>🎨 陳澄波</span>
+            <span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-white/90 text-[10px] font-mono font-bold text-amber-900 border border-amber-200" title="點閱人數">👁 <span data-quiz-count-short="chen">--</span></span>
+          </a>
+          <a href="#lin-quiz" data-quiz-trigger="lin" title="林玉山測驗（點擊前往）" class="inline-flex items-center gap-1 hover:text-crimson transition-colors py-1.5 px-2 rounded-lg bg-emerald-50/70 hover:bg-emerald-100/80 border border-emerald-200/80 font-bold text-emerald-800 whitespace-nowrap">
+            <span>🌾 林玉山</span>
+            <span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-white/90 text-[10px] font-mono font-bold text-emerald-900 border border-emerald-200" title="點閱人數">👁 <span data-quiz-count-short="lin">--</span></span>
+          </a>
+          <a href="ishikawa-quiz.html" title="石川欽一郎測驗（點擊前往）" class="inline-flex items-center gap-1 hover:text-indigo-800 transition-colors py-1.5 px-2 rounded-lg bg-indigo-50 text-indigo-900 border border-indigo-200 font-bold hover:bg-indigo-100 whitespace-nowrap">
+            <span>🏛️ 石川欽一郎</span>
+            <span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-white/90 text-[10px] font-mono font-bold text-indigo-900 border border-indigo-200" title="點閱人數">👁 <span data-quiz-count-short="ishikawa">--</span></span>
+          </a>
+          <a href="#assessment" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson whitespace-nowrap">評量特色</a>
+          <a href="#quiz-section" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson font-bold text-crimson whitespace-nowrap">🎯 實務自評</a>
+          <a href="#posters" class="hover:text-crimson transition-colors py-2 border-b-2 border-transparent hover:border-crimson whitespace-nowrap">海報特展</a>
         </nav>
 
         <!-- CTA & Mobile Toggle -->
-        <div class="flex items-center space-x-3">
-          <a href="#courses" class="hidden sm:inline-flex items-center px-4 py-2 text-xs font-medium text-white bg-crimson hover:bg-crimson/90 rounded-full shadow-sm hover:shadow transition-all">
+        <div class="flex items-center space-x-3 shrink-0">
+          <a href="#courses" class="hidden 2xl:inline-flex items-center px-4 py-2 text-xs font-medium text-white bg-crimson hover:bg-crimson/90 rounded-full shadow-sm hover:shadow transition-all whitespace-nowrap">
             <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
             探索課程單元
           </a>
-          <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-md text-gray-700 hover:text-crimson hover:bg-sand focus:outline-none">
+          <button id="mobile-menu-btn" class="xl:hidden p-2 rounded-md text-gray-700 hover:text-crimson hover:bg-sand focus:outline-none">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
           </button>
         </div>
@@ -166,13 +175,22 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-paper/95 border-b border-gold/30 px-4 pt-2 pb-6 space-y-3 font-serif-title text-base">
+    <div id="mobile-menu" class="hidden xl:hidden bg-paper/95 border-b border-gold/30 px-4 pt-2 pb-6 space-y-3 font-serif-title text-base">
       <a href="#roadmap" class="block py-2 text-gray-800 hover:text-crimson">6道縱向地圖</a>
       <a href="#orientations" class="block py-2 text-gray-800 hover:text-crimson">全人教育3取向</a>
       <a href="#courses" class="block py-2 text-gray-800 hover:text-crimson">年級課程單元</a>
-      <a href="#chen-quiz" class="block py-2 text-amber-800 font-bold hover:text-crimson">🎨 陳澄波美學測驗</a>
-      <a href="#lin-quiz" class="block py-2 text-emerald-800 font-bold hover:text-crimson">🌾 林玉山生態測驗</a>
-      <a href="ishikawa-quiz.html" class="block py-2 text-indigo-900 font-bold hover:text-indigo-700 bg-indigo-50/60 px-3 rounded-lg">🏛️ 石川欽一郎水彩測驗</a>
+      <a href="#chen-quiz" data-quiz-trigger="chen" class="flex items-center justify-between py-2 text-amber-800 font-bold hover:text-crimson">
+        <span>🎨 陳澄波美學測驗</span>
+        <span class="px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-xs font-mono text-amber-900">👁 <span data-quiz-count-short="chen">--</span></span>
+      </a>
+      <a href="#lin-quiz" data-quiz-trigger="lin" class="flex items-center justify-between py-2 text-emerald-800 font-bold hover:text-crimson">
+        <span>🌾 林玉山生態測驗</span>
+        <span class="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-mono text-emerald-900">👁 <span data-quiz-count-short="lin">--</span></span>
+      </a>
+      <a href="ishikawa-quiz.html" class="flex items-center justify-between py-2 text-indigo-900 font-bold hover:text-indigo-700 bg-indigo-50/60 px-3 rounded-lg">
+        <span>🏛️ 石川欽一郎水彩測驗</span>
+        <span class="px-2 py-0.5 rounded-full bg-white border border-indigo-200 text-xs font-mono text-indigo-900">👁 <span data-quiz-count-short="ishikawa">--</span></span>
+      </a>
       <a href="#assessment" class="block py-2 text-gray-800 hover:text-crimson">雙軌評量與特色</a>
       <a href="#quiz-section" class="block py-2 text-crimson font-bold hover:text-crimson">🎯 實務自評測驗 (17項)</a>
       <a href="#posters" class="block py-2 text-gray-800 hover:text-crimson">海報與圖檔特展</a>
@@ -881,8 +899,16 @@
       
       <!-- Section Header -->
       <div class="text-center space-y-3 mb-12">
-        <div class="inline-block px-3 py-1 rounded-full bg-white border border-gold/40 text-xs font-serif-title text-crimson font-bold">
-          Interactive Art History Quiz
+        <div class="flex flex-wrap items-center justify-center gap-2">
+          <div class="inline-block px-3 py-1 rounded-full bg-white border border-gold/40 text-xs font-serif-title text-crimson font-bold">
+            Interactive Art History Quiz
+          </div>
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-xs font-sans text-amber-900 shadow-sm">
+            <span>👁</span>
+            <span>點閱人數：</span>
+            <span data-quiz-count="chen" class="font-mono font-bold text-crimson">--</span>
+            <span>人次</span>
+          </div>
         </div>
         <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-ink">
           🎨 陳澄波藝術史與美學思維隨堂測驗
@@ -994,8 +1020,16 @@
       
       <!-- Section Header -->
       <div class="text-center space-y-3 mb-12">
-        <div class="inline-block px-3 py-1 rounded-full bg-white border border-gold/40 text-xs font-serif-title text-emerald-800 font-bold">
-          National Treasure Art History Quiz
+        <div class="flex flex-wrap items-center justify-center gap-2">
+          <div class="inline-block px-3 py-1 rounded-full bg-white border border-gold/40 text-xs font-serif-title text-emerald-800 font-bold">
+            National Treasure Art History Quiz
+          </div>
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-sans text-emerald-900 shadow-sm">
+            <span>👁</span>
+            <span>點閱人數：</span>
+            <span data-quiz-count="lin" class="font-mono font-bold text-emerald-800">--</span>
+            <span>人次</span>
+          </div>
         </div>
         <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-ink">
           🌾 林玉山生態美學與國寶畫作隨堂測驗
@@ -1108,9 +1142,17 @@
         <div class="absolute -right-12 -bottom-12 w-64 h-64 bg-amber-400/10 rounded-full blur-2xl pointer-events-none"></div>
         <div class="relative z-10 space-y-6">
           <div class="flex flex-wrap items-center justify-between gap-3">
-            <span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 border border-amber-300/40 text-xs font-serif-title font-bold tracking-wider">
-              啟蒙恩師 ‧ 水彩光影核心測驗
-            </span>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 border border-amber-300/40 text-xs font-serif-title font-bold tracking-wider">
+                啟蒙恩師 ‧ 水彩光影核心測驗
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-amber-200 border border-amber-300/30 text-xs font-sans">
+                <span>👁</span>
+                <span>點閱人數：</span>
+                <span data-quiz-count="ishikawa" class="font-mono font-bold text-white">--</span>
+                <span>人次</span>
+              </span>
+            </div>
             <span class="text-xs text-stone-300 font-serif">
               六年級部訂課程 ‧ 代表藝術家深度檢測
             </span>
@@ -2797,6 +2839,7 @@ ${reflect2}
     function selectChenOption(selectedIdx) {
       if (answeredChen) return;
       answeredChen = true;
+      if (typeof recordQuizView === 'function') recordQuizView('chen');
 
       const q = chenQuizData[currentChenIndex];
       const isCorrect = (selectedIdx === q.answer);
@@ -3081,6 +3124,7 @@ ${reflect2}
     function selectLinOption(selectedIdx) {
       if (answeredLin) return;
       answeredLin = true;
+      if (typeof recordQuizView === 'function') recordQuizView('lin');
 
       const q = linQuizData[currentLinIndex];
       const isCorrect = (selectedIdx === q.answer);
@@ -3183,13 +3227,106 @@ ${reflect2}
       });
     }
 
-    // Auto init quiz on page load
+    // ==========================================
+    // QUIZ VIEW COUNTER MODULE (CountAPI + Local Fallback)
+    // ==========================================
+    const QUIZ_COUNTER_API = 'https://countapi.mileshilliard.com/api/v1';
+    const QUIZ_COUNTER_KEYS = {
+      chen: 'dt_baichuan_quiz_chen',
+      lin: 'dt_baichuan_quiz_lin',
+      ishikawa: 'dt_baichuan_quiz_ishikawa'
+    };
+
+    function formatViewCount(val) {
+      const n = Number(val);
+      return Number.isFinite(n) && n >= 0 ? n.toLocaleString('zh-TW') : '--';
+    }
+
+    function updateQuizCounterDOM(artist, val) {
+      const formatted = formatViewCount(val);
+      document.querySelectorAll(`[data-quiz-count="${artist}"]`).forEach(el => {
+        el.textContent = formatted;
+      });
+      document.querySelectorAll(`[data-quiz-count-short="${artist}"]`).forEach(el => {
+        el.textContent = formatted;
+      });
+    }
+
+    async function fetchQuizViewCount(artist) {
+      const key = QUIZ_COUNTER_KEYS[artist];
+      if (!key) return;
+      try {
+        const res = await fetch(`${QUIZ_COUNTER_API}/get/${key}`, { cache: 'no-store' });
+        if (res.status === 404) {
+          localStorage.setItem(`baichuan_cache_${artist}`, '0');
+          updateQuizCounterDOM(artist, 0);
+          return;
+        }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const val = Number(data.value) || 0;
+        localStorage.setItem(`baichuan_cache_${artist}`, String(val));
+        updateQuizCounterDOM(artist, val);
+      } catch (err) {
+        const cached = localStorage.getItem(`baichuan_cache_${artist}`);
+        updateQuizCounterDOM(artist, cached !== null ? Number(cached) : 0);
+      }
+    }
+
+    async function recordQuizView(artist) {
+      const key = QUIZ_COUNTER_KEYS[artist];
+      if (!key) return;
+      const sessionFlag = `baichuan_counted_${artist}`;
+      if (sessionStorage.getItem(sessionFlag)) {
+        return;
+      }
+      sessionStorage.setItem(sessionFlag, '1');
+      try {
+        const res = await fetch(`${QUIZ_COUNTER_API}/hit/${key}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const val = Number(data.value) || 0;
+        localStorage.setItem(`baichuan_cache_${artist}`, String(val));
+        updateQuizCounterDOM(artist, val);
+      } catch (err) {
+        sessionStorage.removeItem(sessionFlag);
+        const cached = (Number(localStorage.getItem(`baichuan_cache_${artist}`)) || 0) + 1;
+        localStorage.setItem(`baichuan_cache_${artist}`, String(cached));
+        updateQuizCounterDOM(artist, cached);
+      }
+    }
+
+    function refreshAllQuizCounters() {
+      Object.keys(QUIZ_COUNTER_KEYS).forEach(fetchQuizViewCount);
+    }
+
+    // Auto init quiz and view counters on page load
     document.addEventListener('DOMContentLoaded', () => {
       if (document.getElementById('chen-quiz-question-title')) {
         initChenQuiz();
       }
       if (document.getElementById('lin-quiz-question-title')) {
         initLinQuiz();
+      }
+
+      refreshAllQuizCounters();
+
+      document.querySelectorAll('[data-quiz-trigger]').forEach(link => {
+        link.addEventListener('click', () => {
+          const artist = link.getAttribute('data-quiz-trigger');
+          if (artist) recordQuizView(artist);
+        });
+      });
+
+      // Handle direct URL hash visits (e.g., #chen-quiz or #lin-quiz)
+      if (window.location.hash === '#chen-quiz') recordQuizView('chen');
+      if (window.location.hash === '#lin-quiz') recordQuizView('lin');
+    });
+
+    // Re-sync counts when returning from ishikawa-quiz.html via browser back button (bfcache)
+    window.addEventListener('pageshow', (event) => {
+      if (event.persisted) {
+        refreshAllQuizCounters();
       }
     });
   </script>
